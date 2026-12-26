@@ -17,6 +17,19 @@
     <detail>
 
       <scm:Change>
+        <revision>-dev72
+        </revision>
+                
+        <notes>
+          <scm:Note>Turn off directory listings by default
+          </scm:Note>
+        </notes>
+
+        <path>package/config/FileServlet.assy.xml
+        </path>
+      </scm:Change>
+      
+      <scm:Change>
         <revision>-dev71
         </revision>
                 
