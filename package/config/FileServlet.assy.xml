@@ -1,5 +1,7 @@
 <vfs:FileServlet
   xmlns:vfs="class:/spiralcraft/servlet/vfs/"
   >
-
+  <!-- A folder without a default page is not listed -->
+  <permitDirListing>false
+  </permitDirListing>
 </vfs:FileServlet>
