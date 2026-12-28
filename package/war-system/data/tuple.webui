@@ -1,5 +1,6 @@
 <%@doclet
   tgns:c="bundle://spiralcraft-webapp.war-system/components/"
+  tgns:kit="class:/spiralcraft/servlet/kit/"
   tgns:h="bundle://spiralcraft-webapp.war-system/components/html/"
   tgns:d="class:/spiralcraft/data/"
   tgns:a="class:/spiralcraft/app/"
@@ -25,8 +26,8 @@
     crumbTrailX='[{ [@swm:Path].(path:="/",name:="Home")
                    ,[@swm:Path].(path:="/system/",name:="System")
                    ,[@swm:Path].(path:="/system/data/",name:="Data")
-                   ,[@swm:Path].(path:="/system/data/"+[@su:Path].([a:PathContext].pathInfo).parentPath(),name:=[@su:Path].([a:PathContext].pathInfo).parentPath().toString())
-                   ,[@swm:Path].(path:="/system/data/"+[a:PathContext].pathInfo,name:="Data Item")
+                   ,[@swm:Path].(path:="/system/data/"+[@kit:RequestPath].@encode([@su:Path].([a:PathContext].pathInfo).parentPath().toString()),name:=[@su:Path].([a:PathContext].pathInfo).parentPath().toString())
+                   ,[@swm:Path].(path:="/system/data/"+[@kit:RequestPath].@encode([a:PathContext].pathInfo),name:="Data Item")
                  }]
                 '
       
