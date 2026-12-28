@@ -8,9 +8,9 @@
   textgen:trim="true"
   %>
   <div>
-    <%=[webui:ServiceContext].publicLocator.standardLink("",[webui:ServiceContext].request)/%>
+    <%:[webui:ServiceContext].publicLocator.standardLink("",[webui:ServiceContext].request)/%>
   </div>
   <div>
-    <%=[@net:InetAddress].@getLocalHost().hostName/%> - <%=[@net:InetAddress].@getLocalHost().hostAddress/%> 
+    <%:[@net:InetAddress].@getLocalHost().hostName/%> - <%:[@net:InetAddress].@getLocalHost().hostAddress/%> 
   </div>
 <%/@doclet%>

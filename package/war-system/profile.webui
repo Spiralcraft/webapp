@@ -6,7 +6,7 @@
   tgns:swm="class:/spiralcraft/webapp/meta/"
   %>
   <%comp:dialog-page id="profile" dialogClass="form-dialog"%>
-    <h2>Profile for "<%=[swm:SystemSession].user.commonName/%>"</h2>
+    <h2>Profile for "<%:[swm:SystemSession].user.commonName/%>"</h2>
     <%html:Form%>
       <%html:TupleEditor x="[swm:SystemSession].user"%>
         <ul class="sc-field-grid">

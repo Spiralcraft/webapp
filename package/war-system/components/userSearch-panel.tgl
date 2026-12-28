@@ -51,15 +51,15 @@
         
         <%Iterate x="users()"%>
           <tr class="data-item">
-            <td><%=.principalId/%>
+            <td><%:.principalId/%>
             </td>
-            <td><%=.username/%>
-            </td>
-            <td>
-              <%=[@swm:SystemUser].@findByPrincipalId(.principalId).id/%>
+            <td><%:.username/%>
             </td>
             <td>
-              <a href="users?id=<%=.principalId/%>">View/Edit</a>
+              <%:[@swm:SystemUser].@findByPrincipalId(.principalId).id/%>
+            </td>
+            <td>
+              <a href="users?id=<%:.principalId/%>">View/Edit</a>
             </td>
           </tr>
         <%/Iterate%>

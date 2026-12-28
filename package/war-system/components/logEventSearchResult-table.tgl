@@ -16,21 +16,21 @@
       <tbody>
         <%Iterate x=".[*fn:Sort{`.timestamp`,true}]"%>
           <tr>
-            <td><%=id/%>
+            <td><%:id/%>
             </td>
-            <td><%=sessionId/%></a>
+            <td><%:sessionId/%></a>
             </td>
             <td> 
               <%DateFormat x="timestamp" format="yyyy-MM-dd HH:mm:ss"/%>
             </td>
             <td>
-              <%=eventCode/%>
+              <%:eventCode/%>
             </td>
             <td>
-              <%=eventData/%>
+              <%:eventData/%>
             </td>
             <td>
-              <%=message/%>
+              <%:message/%>
             </td>
           </tr>
         <%/Iterate%>

@@ -18,10 +18,10 @@
     <ul>
       <%Iterate%>
         <li>
-          <h2><a href="<%=.name/%>"><%=.name/%></a></h2>
+          <h2><a href="<%:.name/%>"><%:.name/%></a></h2>
           <ul>
             <%Iterate x=".schema.entities"%>
-              <li><a href="<%=[da:Store].name/%>/<%=.name/%>/"><%=.name/%>( <%=.type.URI/%> )</a>
+              <li><a href="<%:[da:Store].name/%>/<%:.name/%>/"><%:.name/%>( <%:.type.URI/%> )</a>
               </li>
             <%/Iterate%>
           </ul>

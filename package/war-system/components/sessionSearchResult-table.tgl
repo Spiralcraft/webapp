@@ -15,16 +15,16 @@
       <tbody>
         <%Iterate x=".[*fn:Sort{`.startTime`,true}]"%>
           <tr class="data-item">
-            <td><a href="<%=.id/%>"><%=cookie/%></a>
+            <td><a href="<%:.id/%>"><%:cookie/%></a>
             </td>
             <td> 
               <%DateFormat x="startTime" format="yyyy-MM-dd HH:mm:ss"/%>
             </td>
             <td>
-              <%=[@sec:Login].@findById(principalId).username/%>
+              <%:[@sec:Login].@findById(principalId).username/%>
             </td>
             <td>
-             <%=referrer/%>
+             <%:referrer/%>
             </td>
           </tr>
         <%/Iterate%>

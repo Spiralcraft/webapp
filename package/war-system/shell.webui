@@ -19,7 +19,7 @@
           <h3>Mappings</h3>
           <ul>
           <%Iterate x="[shell:ShellService].context.prefixResolver.computeMappings().entrySet()"%>
-            <li><%=./%></li>
+            <li><%:./%></li>
           <%/Iterate%>
           </ul>
         </div>
@@ -29,7 +29,7 @@
           <%Iterate x="[shell:ShellService].context.history.[*fn:Reverse]"%>
             <li>
               <%h:Link onAction="[shell:ShellService].context.commandBuffer=."%>
-                <%=./%>
+                <%:./%>
               <%/h:Link%>
             </li>
           <%/Iterate%>
@@ -48,16 +48,16 @@
             <%If x='exception!=null'%>
               <div class="error">
                 <pre>
-                <%=[@ul:ExceptionUtil].@toText(exception)/%>
+                <%:[@ul:ExceptionUtil].@toText(exception)/%>
                 </pre>
               </div>
             <%Else/%>
               <div class="resultType">
-                Type: <%=lastResultModel.type.typeURI/%>
+                Type: <%:lastResultModel.type.typeURI/%>
               </div>
               <div class="resultDetail">
                 <pre>
-                <%=lastResultModel.toString()/%>
+                <%:lastResultModel.toString()/%>
                 </pre>
               </div>
             <%/If%>

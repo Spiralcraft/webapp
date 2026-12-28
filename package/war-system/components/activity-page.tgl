@@ -19,10 +19,10 @@
           <div class="crumbtrail-container">
             <%Iterate%>
               <%If x="![Iterate].last"%>
-                <span class="crumb crumb-back"><a href="<%=path/%>"><%=name/%></a></span>
+                <span class="crumb crumb-back"><a href="<%:path/%>"><%:name/%></a></span>
                 &nbsp;&raquo;&nbsp;
               <%Else/%>
-                <span class="crumb crumb-last"><%=name/%></span>
+                <span class="crumb crumb-last"><%:name/%></span>
               <%/If%>
             <%/Iterate%>
           </div>

@@ -32,13 +32,13 @@
       
     %>
     <%With x="[#q] { row:=[@j:Integer].@valueOf([@su:Path].([a:PathContext].pathInfo).lastElement()) }"%>
-      <h1><%=[a:PathContext].pathInfo/%></h1>
+      <h1><%:[a:PathContext].pathInfo/%></h1>
     
       <ul class="name-value">
-        <li><label>Store</label> <%=[context].storeName/%></li>
-        <li><label>Location</label> <%=[context].store.localResourceURI/%></li>
-        <li><label>Entity</label> <%=[context].entityName/%></li>
-        <li><label>Type</label> <%=[context].type.URI/%></li>
+        <li><label>Store</label> <%:[context].storeName/%></li>
+        <li><label>Location</label> <%:[context].store.localResourceURI/%></li>
+        <li><label>Entity</label> <%:[context].entityName/%></li>
+        <li><label>Type</label> <%:[context].type.URI/%></li>
       </ul>
     
       <%With x="[*dt:Fetch{[context].fetchType}].()#{.}[ [q].row ]"%>
@@ -50,8 +50,8 @@
               <div class="sc-labeled-control-grid">
                 <%Iterate x="[context].type.fieldSet.fieldNames"%>
                     <%h:FormField%>
-                      <%h:Label%><%=./%><%/h:Label%>
-                      <div class="labeled-control"><%=[context].type.fieldSet.getFieldByName(.).getValue(...)/%></div>
+                      <%h:Label%><%:./%><%/h:Label%>
+                      <div class="labeled-control"><%:[context].type.fieldSet.getFieldByName(.).getValue(...)/%></div>
                     <%/h:FormField%>
                 <%/Iterate%>
               </div>

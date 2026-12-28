@@ -10,7 +10,7 @@
   %>
   <%If x="[wa:SystemSession].user!=null"%>
     <div class="header-auth-dropdown">
-      <a class="dropdown-anchor" href="#"><%=[wa:SystemSession].user.commonName/%></a>
+      <a class="dropdown-anchor" href="#"><%:[wa:SystemSession].user.commonName/%></a>
       <ul class="dropdown">
         <!--
         <li><a href="#">Option1</a></li>
