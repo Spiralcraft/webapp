@@ -10,8 +10,8 @@
   <dependencies>   
     <dependency org="spiralcraft"  name="core"  rev="[0.4.17-dev191,0.5-dev[" />
     <dependency org="spiralcraft"  name="admin"  rev="[0.4.17-dev1,0.5-dev[" />
-    <dependency org="spiralcraft"  name="servlet"  rev="[0.4.17-dev130,0.5-dev[" />
-    <dependency org="spiralcraft"  name="pioneer"  rev="[0.4.17-dev36,0.5-dev[" />
+    <dependency org="spiralcraft"  name="servlet"  rev="[0.4.17-dev131,0.5-dev[" />
+    <dependency org="spiralcraft"  name="pioneer"  rev="[0.4.17-dev37,0.5-dev[" />
     <dependency org="spiralcraft"  name="archetype"  rev="[0.4.17-dev1,0.5-dev[" />
     <dependency org="spiralcraft"  name="jsclient"  rev="[0.4.15-dev1,0.5-dev[" />
     <dependency org="spiralcraft"  name="sql"  rev="[0.4.17-dev1,0.5-dev[" conf="*->runtime"/>

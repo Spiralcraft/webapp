@@ -3,6 +3,7 @@
   xmlns:waan="class:/spiralcraft/webapp/analytics/"
   xmlns:dt="class:/spiralcraft/data/task/"
   xmlns:http="class:/javax/servlet/http/"
+  xmlns:kit="class:/spiralcraft/servlet/kit/"
   xmlns:fn="class:/spiralcraft/lang/functions/">
         
   <constructor>
@@ -12,7 +13,7 @@
        ,.clientAddress=[http:HttpServletRequest].remoteAddr
        ,.userAgent=[http:HttpServletRequest].getHeader("User-Agent")
        ,.referrer=[http:HttpServletRequest].getHeader("Referer")
-       ,.requestURL=[http:HttpServletRequest].getRequestURL().toString()
+       ,.requestURL=[@kit:RequestPath].@fullRequestURL([http:HttpServletRequest])
        ,.
       }
       .@log("Constructed "+.)

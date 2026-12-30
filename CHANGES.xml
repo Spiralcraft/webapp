@@ -16,6 +16,20 @@
 
     <detail>
 
+      
+      <scm:Change>
+        <revision>-dev74
+        </revision>
+                
+        <notes>
+          <scm:Note>Use new requestURL definition for analytics
+          </scm:Note>
+        </notes>
+
+        <path>package/war-webui/config/AnalyticsFilter.assy.xml
+        </path>
+      </scm:Change>
+
       <scm:Change>
         <revision>-dev72
         </revision>
